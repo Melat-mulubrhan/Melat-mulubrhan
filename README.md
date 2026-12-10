@@ -10,8 +10,8 @@
  
 <img
   src="./Neon%2520Coder%2520Girl_%2520A%2520Nine-Frame%2520Animation.gif"
-  width="270"
- heghit='850'>
+  width="300"
+ heghit='850'
   alt="Melat coding portrait"
 />
 
