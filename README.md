@@ -144,6 +144,21 @@ My personal website for presenting my developer profile and professional journey
 
 ---
 
+## 🍽️ GooMel — Project Screenshots
+
+### Homepage
+<img src="./screenshots/goomel-home.jpg" width="100%" alt="GooMel homepage"/>
+
+### Restaurant Menu
+<img src="./screenshots/goomel-menu.jpg" width="100%" alt="GooMel restaurant menu"/>
+
+### Customer Ordering
+<img src="./screenshots/goomel-order.jpg" width="100%" alt="GooMel ordering page"/>
+
+### Manager Dashboard
+<img src="./screenshots/goomel-dashboard.jpg" width="100%" alt="GooMel manager dashboard"/>
+
+
 ## <img src="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/graph-up.svg" width="22" alt="Statistics"/> GitHub Statistics
 
 <div align="center">
