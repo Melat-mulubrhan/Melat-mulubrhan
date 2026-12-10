@@ -1,6 +1,8 @@
  <!-- ANIMATED INTRODUCTION -->
 <div align="center">
-
+ <div align="center">
+  <img src="./melat-github-animated-profiel.gif" width="350" alt="Melat animated profile">
+</div>
 # Hi, I'm Melat Mulubrhan 👋
 
 ### 💻 Software Engineering Student | Aspiring Full-Stack Developer
