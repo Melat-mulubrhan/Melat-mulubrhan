@@ -148,55 +148,71 @@ A personal website showcasing my developer profile, skills, projects, and profes
 
 ## <img src="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/images.svg" width="22" alt="Gallery"/> GooMel | Project Preview
 
+ 
+## <img src="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/images.svg" width="22" alt="Gallery"/> GooMel | Project Preview
+
 <div align="center">
 
 <b>Restaurant Digital Platform</b>
 
+</div>
+
+<table width="100%" border="0" cellpadding="8" cellspacing="0">
+<tr>
+<td align="center" width="100%">
+
+<b>01. Homepage</b>
+
 <br/><br/>
 
- 
+<img src="./screenshots/goomel-home.jpg" width="100%" alt="GooMel Homepage"/>
 
-<img
-  src="./screenshots/goomel-home.jpg"
-  width="100%"
-  alt="GooMel Homepage"
-/>
+</td>
+</tr>
 
----
+<tr>
+<td align="center" width="100%">
 
- 
+<b>02. Digital Menu</b>
 
-<img
-  src="./screenshots/goomel-menu.png"
-  width="100%"
-  alt="GooMel Digital Menu"
-/>
+<br/><br/>
 
----
+<img src="./screenshots/goomel-menu.png" width="100%" alt="GooMel Restaurant Menu"/>
 
- 
+</td>
+</tr>
 
-<img
-  src="./screenshots/goomel-order.png"
-  width="100%"
-  alt="GooMel Customer Ordering"
-/>
+<tr>
+<td align="center" width="100%">
 
----
+<b>03. Customer Ordering</b>
 
- 
+<br/><br/>
 
-<img
-  src="./screenshots/goomel-dashboard.jpg"
-  width="100%"
-  alt="GooMel Manager Dashboard"
-/>
+<img src="./screenshots/goomel-order.png" width="100%" alt="GooMel Customer Ordering"/>
 
-<br/>
+</td>
+</tr>
+
+<tr>
+<td align="center" width="100%">
+
+<b>04. Manager Dashboard</b>
+
+<br/><br/>
+
+<img src="./screenshots/goomel-dashboard.jpg" width="100%" alt="GooMel Manager Dashboard"/>
+
+</td>
+</tr>
+</table>
+
+<div align="center">
 
 <i>Homepage · Digital Menu · Online Ordering · Management Dashboard</i>
 
 </div>
+
 
 ---
 
