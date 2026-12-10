@@ -5,13 +5,13 @@
 
 <table>
 <tr>
-<td width="50%" align="center" valign="middle">
+<td width="50%" align="center" valign="middle" style="padding:0;">
 
  
-<img
-  src="./Neon%2520Coder%2520Girl_%2520A%2520Nine-Frame%2520Animation.gif"
-  width="300"
- heghit='850'
+  <img
+        src="./YOUR-GIF-FILENAME.gif"
+        width="100%"
+        style="display:block; width:100%; margin:0; padding:0;"
   alt="Melat coding portrait"
 />
 
