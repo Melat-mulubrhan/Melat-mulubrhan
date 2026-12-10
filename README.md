@@ -1,4 +1,4 @@
-  
+ 
 <div align="center">
 
 <img
@@ -59,7 +59,10 @@ I'm a Software Engineering student at Adama Science and Technology University, i
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,python,cpp,java,firebase,git,github,vscode&perline=6" alt="Technologies and Tools"/>
+<img
+  src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,python,cpp,java,firebase,git,github,vscode&perline=6"
+  alt="Technologies and Tools"
+/>
 
 </div>
 
@@ -69,86 +72,116 @@ I'm a Software Engineering student at Adama Science and Technology University, i
 
 <div align="center">
 
-### <img src="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/1-circle-fill.svg" width="20" alt="01"/> GooMel
+<h3>
+  <img src="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/1-circle-fill.svg" width="18" alt="1"/>
+  GooMel
+</h3>
 
-**Restaurant Digital Platform**
+<b>Restaurant Digital Platform</b>
 
+<p>
 A digital platform designed to help restaurants manage their online presence, menus, and customer orders.
+</p>
 
-**Key Features**
+<b>Key Features</b>
+
 - Individual restaurant websites
 - QR digital menus
 - Online ordering
 - Restaurant management dashboard
 - Menu management
 
----
+<br/>
 
-### <img src="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/2-circle-fill.svg" width="20" alt="02"/> Pink Fashion Store
+<h3>
+  <img src="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/2-circle-fill.svg" width="18" alt="2"/>
+  Pink Fashion Store
+</h3>
 
-**Fashion E-commerce Website**
+<b>Fashion E-commerce Website</b>
 
+<p>
 An online fashion store focused on product presentation and a simple shopping experience.
+</p>
 
-**Key Features**
+<b>Key Features</b>
+
 - Product presentation
 - Shopping interface
 - Fashion collections
 - Responsive website design
 
----
+<br/>
 
-### <img src="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/3-circle-fill.svg" width="20" alt="03"/> Nardi's
+<h3>
+  <img src="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/3-circle-fill.svg" width="18" alt="3"/>
+  Nardi's
+</h3>
 
-**Shop Website Project**
+<b>Shop Website Project</b>
 
+<p>
 A website project focused on presenting a business and its products online.
+</p>
 
-**Key Features**
+<b>Key Features</b>
+
 - Shop presentation
 - Product information
 - Business online presence
 
----
+<br/>
 
-### <img src="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/4-circle-fill.svg" width="20" alt="04"/> Summer Tutor
+<h3>
+  <img src="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/4-circle-fill.svg" width="18" alt="4"/>
+  Summer Tutor
+</h3>
 
-**Educational Project**
+<b>Educational Project</b>
 
+<p>
 An educational project focused on tutoring services and student learning opportunities.
+</p>
 
-**Key Features**
+<b>Key Features</b>
+
 - Tutoring services
 - Student learning support
 - Educational opportunities
 
----
+<br/>
 
-### <img src="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/5-circle-fill.svg" width="20" alt="05"/> Personal Developer Portfolio
+<h3>
+  <img src="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/5-circle-fill.svg" width="18" alt="5"/>
+  Personal Developer Portfolio
+</h3>
 
-**Personal Portfolio Website**
+<b>Personal Portfolio Website</b>
 
+<p>
 A personal website showcasing my developer profile, skills, projects, and professional journey.
+</p>
 
-**Key Features**
+<b>Key Features</b>
+
 - Developer introduction
 - Skills and technologies
 - Featured projects
 - Contact information
 
----
+<br/>
 
-### <img src="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/stars.svg" width="20" alt=""/> MORE TO COME
+<h3>
+  <img src="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/stars.svg" width="18" alt="More"/>
+  MORE TO COME
+</h3>
 
-*Learning, experimenting, and building new digital solutions.*
+<i>Learning, experimenting, and building new digital solutions.</i>
 
 </div>
 
 ---
 
-## <img src="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/images.svg" width="22" alt="Gallery"/> GooMel | Project Preview
-
- 
 ## <img src="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/images.svg" width="22" alt="Gallery"/> GooMel | Project Preview
 
 <div align="center">
@@ -157,62 +190,39 @@ A personal website showcasing my developer profile, skills, projects, and profes
 
 </div>
 
-<table width="100%" border="0" cellpadding="8" cellspacing="0">
+<table width="100%" border="0" cellpadding="10" cellspacing="0">
 <tr>
-<td align="center" width="100%">
+<td align="center">
 
-<b>01. Homepage</b>
-
-<br/><br/>
-
-<img src="./screenshots/goomel-home.jpg" width="100%" alt="GooMel Homepage"/>
+<img src="./screenshots/goomel-home.jpg" width="75%" alt="GooMel Homepage"/>
 
 </td>
 </tr>
 
 <tr>
-<td align="center" width="100%">
+<td align="center">
 
-<b>02. Digital Menu</b>
-
-<br/><br/>
-
-<img src="./screenshots/goomel-menu.png" width="100%" alt="GooMel Restaurant Menu"/>
+<img src="./screenshots/goomel-menu.png" width="75%" alt="GooMel Restaurant Menu"/>
 
 </td>
 </tr>
 
 <tr>
-<td align="center" width="100%">
+<td align="center">
 
-<b>03. Customer Ordering</b>
-
-<br/><br/>
-
-<img src="./screenshots/goomel-order.png" width="100%" alt="GooMel Customer Ordering"/>
+<img src="./screenshots/goomel-order.png" width="75%" alt="GooMel Customer Ordering"/>
 
 </td>
 </tr>
 
 <tr>
-<td align="center" width="100%">
+<td align="center">
 
-<b>04. Manager Dashboard</b>
-
-<br/><br/>
-
-<img src="./screenshots/goomel-dashboard.jpg" width="100%" alt="GooMel Manager Dashboard"/>
+<img src="./screenshots/goomel-dashboard.jpg" width="75%" alt="GooMel Manager Dashboard"/>
 
 </td>
 </tr>
 </table>
-
-<div align="center">
-
-<i>Homepage · Digital Menu · Online Ordering · Management Dashboard</i>
-
-</div>
-
 
 ---
 
@@ -221,15 +231,15 @@ A personal website showcasing my developer profile, skills, projects, and profes
 <div align="center">
 
 <img
-src="https://github-stats-extended.vercel.app/api?username=melat-mulubrhan&show_icons=true&theme=tokyonight&hide_border=true"
-width="48%"
-alt="GitHub Statistics"
+  src="https://github-stats-extended.vercel.app/api?username=melat-mulubrhan&show_icons=true&theme=tokyonight&hide_border=true"
+  width="48%"
+  alt="GitHub Statistics"
 />
 
 <img
-src="https://github-stats-extended.vercel.app/api/top-langs/?username=melat-mulubrhan&layout=compact&theme=tokyonight&hide_border=true"
-width="48%"
-alt="Most Used Languages"
+  src="https://github-stats-extended.vercel.app/api/top-langs/?username=melat-mulubrhan&layout=compact&theme=tokyonight&hide_border=true"
+  width="48%"
+  alt="Most Used Languages"
 />
 
 </div>
@@ -241,7 +251,10 @@ alt="Most Used Languages"
 <div align="center">
 
 <a href="https://github.com/melat-mulubrhan">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  <img
+    src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"
+    alt="GitHub"
+  />
 </a>
 
 </div>
@@ -256,6 +269,10 @@ alt="Most Used Languages"
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=8B5CF6&height=90&section=footer" width="100%" alt="Purple wave footer"/>
+<img
+  src="https://capsule-render.vercel.app/api?type=waving&color=8B5CF6&height=90&section=footer"
+  width="100%"
+  alt="Purple wave footer"
+/>
 
 </div>
