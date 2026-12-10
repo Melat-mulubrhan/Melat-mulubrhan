@@ -4,7 +4,7 @@
 <table>
 <tr>
 <td width="38%" align="center">
-<img src="./Neon%20Coder%20Girl_%20A%20Nine-Frame%20Animation.gif" width="300" alt="Melat coding portrait"/>
+<img src="./Neon%20Coder%20Girl_%20A%20Nine-Frame%20Animation.gif" width="270" alt="Melat coding portrait"/>
 </td>
 <td width="62%" valign="middle">
 
@@ -144,21 +144,61 @@ My personal website for presenting my developer profile and professional journey
 
 ---
 
- 
-  
+## <img src="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/images.svg" width="22" alt="Gallery"/> GooMel | Project Preview
 
-###  Restaurant Menu
-<img src="./screenshots/goomel-home.jpg" width="100%" alt="GooMel homepage"/>
+<p align="center">
+<b>Restaurant Digital Platform</b>
+</p>
 
-###  Dashboard
-<img src="./screenshots/goomel-menu.png" width="100%" alt="GooMel restaurant menu"/>
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
 
-### 
-<img src="./screenshots/goomel-order.png" width="100%" alt="GooMel ordering page"/>
+<b>01. Homepage</b>
 
-###  Home
-<img src="./screenshots/goomel-dashboard.jpg" width="100%" alt="GooMel manager dashboard"/>
+<br/><br/>
 
+<img src="./screenshots/goomel-home.jpg" width="95%" alt="GooMel Homepage"/>
+
+</td>
+<td width="50%" align="center" valign="top">
+
+<b>02. Digital Menu</b>
+
+<br/><br/>
+
+<img src="./screenshots/goomel-menu.png" width="95%" alt="GooMel Restaurant Menu"/>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" align="center" valign="top">
+
+<b>03. Customer Ordering</b>
+
+<br/><br/>
+
+<img src="./screenshots/goomel-order.png" width="95%" alt="GooMel Customer Ordering"/>
+
+</td>
+<td width="50%" align="center" valign="top">
+
+<b>04. Manager Dashboard</b>
+
+<br/><br/>
+
+<img src="./screenshots/goomel-dashboard.jpg" width="95%" alt="GooMel Manager Dashboard"/>
+
+</td>
+</tr>
+</table>
+
+<p align="center">
+<i>Homepage · Digital Menu · Online Ordering · Management Dashboard</i>
+</p>
+
+---
 
 ## <img src="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/graph-up.svg" width="22" alt="Statistics"/> GitHub Statistics
 
