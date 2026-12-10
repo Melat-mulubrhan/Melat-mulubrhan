@@ -169,7 +169,7 @@ A personal website showcasing my developer profile, skills, projects, and profes
 </td>
 <td width="50%" align="center" valign="top">
 
-<b>02.   Manager Dashboard</b>
+<b>02.    Homepage</b>
 
 <br/><br/>
 
@@ -190,19 +190,61 @@ A personal website showcasing my developer profile, skills, projects, and profes
 </td>
 <td width="50%" align="center" valign="top">
 
-<b>04.  Homepage</b>
+<b>04.  ManagerDashboard</b>
 
 <br/><br/>
+ 
+## <img src="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/images.svg" width="22" alt=""/> GooMel | Project Preview
 
-<img src="./screenshots/goomel-dashboard.jpg" width="95%" alt="GooMel Manager Dashboard"/>
+<div align="center">
 
-</td>
-</tr>
-</table>
+**RESTAURANT DIGITAL PLATFORM**
 
-<p align="center">
+<br/>
+
+**01 · <img src="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/house.svg" width="16" alt=""/> Homepage**
+
+<img
+  src="./screenshots/goomel-home.jpg"
+  width="100%"
+  alt="GooMel Homepage"
+/>
+
+---
+
+**02 · <img src="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/menu-button-wide.svg" width="16" alt=""/> Digital Menu**
+
+<img
+  src="./screenshots/goomel-menu.png"
+  width="100%"
+  alt="GooMel Digital Menu"
+/>
+
+---
+
+**03 · <img src="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/cart.svg" width="16" alt=""/> Customer Ordering**
+
+<img
+  src="./screenshots/goomel-order.png"
+  width="100%"
+  alt="GooMel Customer Ordering"
+/>
+
+---
+
+**04 · <img src="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/graph-up.svg" width="16" alt=""/> Manager Dashboard**
+
+<img
+  src="./screenshots/goomel-dashboard.jpg"
+  width="100%"
+  alt="GooMel Manager Dashboard"
+/>
+
+<br/>
+
 <i>Homepage · Digital Menu · Online Ordering · Management Dashboard</i>
-</p>
+
+</div>
 
 ---
 
