@@ -65,98 +65,86 @@ I'm a Software Engineering student at Adama Science and Technology University, i
 </div>
 
 ---
+ 
+## <img src="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/briefcase.svg" width="22" alt=""/> Featured Projects
 
-## <img src="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/briefcase.svg" width="22" alt="Projects"/> Featured Projects
+<div align="center">
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### <img src="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/1-circle-fill.svg" width="20" alt="01"/> GooMel
 
-<h3>01. GooMel</h3>
+**Restaurant Digital Platform**
 
-<b>Restaurant Digital Platform</b>
+A digital platform designed to help restaurants manage their online presence, menus, and customer orders.
 
-A platform designed to help restaurants establish and manage their digital presence.
-
+**Key Features**
 - Individual restaurant websites
 - QR digital menus
 - Online ordering
 - Restaurant management dashboard
-- Menu and business information management
+- Menu management
 
-</td>
-<td width="50%" valign="top">
+---
 
-<h3>02. Pink Fashion Store</h3>
+### <img src="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/2-circle-fill.svg" width="20" alt="02"/> Pink Fashion Store
 
-<b>Fashion E-commerce Website</b>
+**Fashion E-commerce Website**
 
-An online fashion store project focused on presenting products and creating a simple shopping experience.
+An online fashion store focused on product presentation and a simple shopping experience.
 
+**Key Features**
 - Product presentation
-- Online shopping interface
-- Fashion store website
-- Frontend development
+- Shopping interface
+- Fashion collections
+- Responsive website design
 
-</td>
-</tr>
+---
 
-<tr>
-<td width="50%" valign="top">
+### <img src="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/3-circle-fill.svg" width="20" alt="03"/> Nardi's
 
-<h3>03. Nardi's</h3>
+**Shop Website Project**
 
-<b>Shop Website Project</b>
+A website project focused on presenting a business and its products online.
 
-A digital shop project focused on presenting a business and its products online.
-
+**Key Features**
 - Shop presentation
 - Product information
 - Business online presence
-- Website development
 
-</td>
-<td width="50%" valign="top">
+---
 
-<h3>04. Summer Tutor</h3>
+### <img src="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/4-circle-fill.svg" width="20" alt="04"/> Summer Tutor
 
-<b>Educational Project</b>
+**Educational Project**
 
-A tutoring project focused on supporting students through educational and learning opportunities.
+An educational project focused on tutoring services and student learning opportunities.
 
+**Key Features**
 - Tutoring services
 - Student learning support
 - Educational opportunities
-- Learning support
 
-</td>
-</tr>
+---
 
-<tr>
-<td width="50%" valign="top">
+### <img src="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/5-circle-fill.svg" width="20" alt="05"/> Personal Developer Portfolio
 
-<h3>05. Personal Developer Portfolio</h3>
+**Personal Portfolio Website**
 
-<b>Personal Portfolio Website</b>
+A personal website showcasing my developer profile, skills, projects, and professional journey.
 
-My personal website for presenting my developer profile and professional journey.
-
-- About me and skills
+**Key Features**
+- Developer introduction
+- Skills and technologies
 - Featured projects
-- Developer profile
 - Contact information
-- Professional online presence
 
-</td>
-<td width="50%" valign="middle" align="center">
+---
 
-<h3>MORE TO COME</h3>
+### <img src="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/stars.svg" width="20" alt=""/> MORE TO COME
 
-<p>Continuously learning, experimenting, and building new digital solutions.</p>
+*Learning, experimenting, and building new digital solutions.*
 
-</td>
-</tr>
-</table>
+</div>
+
 
 ---
 
