@@ -14,14 +14,14 @@
 <td width="38%" align="center">
  <img
   src="./Neon%20Coder%20Girl_%20A%20Nine-Frame%20Animation.gif"
-  width="270"
+  width="300%"
   alt="Melat coding portrait"
   style="border-radius: 25px; border: 2px solid #8B5CF6;"
 />
 </td>
 <td width="62%" valign="middle">
 
-<h1>MELAT MULUBIRHAN</h1>
+<h1>Hi there, I am Melat Mulubrhan</h1>
 
 <h3>Software Engineering Student</h3>
 
