@@ -10,9 +10,7 @@
 
 Building practical digital solutions through creativity, technology, and continuous learning.
 
-\<a href="[https://github.com/melat-mulubrhan](https://github.com/melat-mulubrhan)">
-\<img src="[https://img.shields.io/badge/GitHub-Visit%20Profile-8B5CF6?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Visit%20Profile-8B5CF6?style=for-the-badge\&logo=github\&logoColor=white)"/>
-\</a>
+\<a href="[https://github.com/melat-mulubrhan](https://github.com/melat-mulubrhan)"> \<img src="[https://img.shields.io/badge/GitHub-Visit%20Profile-8B5CF6?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Visit%20Profile-8B5CF6?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
 
 \</td>
 \</tr>
@@ -58,8 +56,7 @@ A platform designed to help restaurants establish and manage their digital prese
 - Restaurant management dashboard
 - Menu and business information management
 
-\</td>
-\<td width="50%" valign="top">
+\</td> \<td width="50%" valign="top">
 
 ### 02. Pink Fashion Store
 
@@ -72,11 +69,9 @@ An online fashion shopping project focused on presenting products and creating a
 - Fashion store website
 - Frontend development
 
-\</td>
-\</tr>
+\</td> \</tr>
 
-\<tr>
-\<td width="50%" valign="top">
+\<tr> \<td width="50%" valign="top">
 
 ### 03. Nardi's
 
@@ -89,8 +84,7 @@ A digital shop project focused on presenting a business and its products online.
 - Business online presence
 - Website development
 
-\</td>
-\<td width="50%" valign="top">
+\</td> \<td width="50%" valign="top">
 
 ### 04. Summer Tutor
 
@@ -146,9 +140,7 @@ Continuously learning, experimenting, and building new digital solutions.
 
 \<div align="center">
 
-\<a href="[https://github.com/melat-mulubrhan](https://github.com/melat-mulubrhan)">
-\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
-\</a>
+\<a href="[https://github.com/melat-mulubrhan](https://github.com/melat-mulubrhan)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
 
 \</div>
 
