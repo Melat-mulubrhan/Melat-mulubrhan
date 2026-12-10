@@ -1,4 +1,6 @@
- 
+ <div align="center">
+  <img src="./github-banner.png" width="100%" alt="Melat Mulubirhan GitHub Banner"/>
+</div>
 <div align="center">
 
 <table>
