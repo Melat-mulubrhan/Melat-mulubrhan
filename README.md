@@ -7,11 +7,13 @@
 <tr>
 <td width="50%" align="center" valign="middle">
 
+ 
 <img
-  src="./Neon%20Coder%20Girl_%20A%20Nine-Frame%20Animation.gif"
+  src="./Neon%2520Coder%2520Girl_%2520A%2520Nine-Frame%2520Animation.gif"
   width="270"
   alt="Melat coding portrait"
 />
+
 
 </td>
 <td width="50%" valign="middle">
