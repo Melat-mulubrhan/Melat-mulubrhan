@@ -5,7 +5,7 @@
 
 <table>
 <tr>
-<td width="100%" align="center" valign="middle">
+<td width="50%" align="center" valign="middle">
 
  
 <img
