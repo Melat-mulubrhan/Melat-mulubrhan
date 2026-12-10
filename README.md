@@ -5,7 +5,7 @@
 <tr>
 <td width="50%" align="left" valign="middle">
 
-<img src="./coding.gif" width="100%" alt="Melat coding animation"/>
+<img src="./animation.gif.gif" width="100%" alt="Melat coding animation"/>
 
 </td>
 <td width="50%" align="center" valign="middle">
