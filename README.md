@@ -3,13 +3,12 @@
 
 <table width="100%" border="0" cellpadding="0" cellspacing="0">
 <tr>
-<td width="50%" align="left" valign="middle">
+<td width="50%" align="center" valign="middle">
 
 <img src="./animation.gif.gif" width="100%" alt="Melat coding animation"/>
 
 </td>
- 
-<div align="center">
+<td width="50%" align="center" valign="middle">
 
 <h1>
   <span style="color:#A78BFA;">Hi there,</span>
@@ -41,8 +40,9 @@
   />
 </a>
 
-</div>
-
+</td>
+</tr>
+</table>
 
 </div>
 
