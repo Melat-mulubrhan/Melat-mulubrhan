@@ -1,52 +1,46 @@
  
 <div align="center">
 
-<table width="100%" border="0" cellpadding="0" cellspacing="0">
-<tr>
-<td width="50%" align="center" valign="middle">
-
-<img src="./animation.gif.gif" width="100%" alt="Melat coding animation"/>
-
-</td>
-<td width="50%" align="center" valign="middle">
-
- <h1>
-  <span style="color:#A78BFA;">HELLO, I'M</span>
-  <br/>
-  <span style="color:#60A5FA;">MELAT.</span>
-</h1>
+<img
+  src="./animation.gif.gif"
+  width="100%"
+  alt="Melat coding animation"
+/>
 
 <h2>
-  <span style="color:#C084FC;">Software Engineering Student</span>
+  <span style="color:#A78BFA;">HELLO, I'M MELAT.</span>
 </h2>
 
 <h3>
-  <span style="color:#818CF8;">Aspiring Full-Stack Developer</span>
+  <span style="color:#60A5FA;">Software Engineering Student</span>
 </h3>
 
 <p>
-  <span style="color:#CBD5E1; font-size:16px;">
-    Passionate about engineering impactful digital experiences
-    through innovative thinking, modern technologies,
-    and continuous growth.
-  </span>
+  <strong>
+    <span style="color:#C084FC;">Aspiring Full-Stack Developer</span>
+  </strong>
 </p>
- 
+
+<p>
+  Building practical digital solutions through
+  creativity, technology, and continuous learning.
+</p>
 
 <br/>
 
 <a href="https://github.com/melat-mulubrhan">
   <img
-    src="https://img.shields.io/badge/EXPLORE%20MY%20GITHUB-8B5CF6?style=for-the-badge&logo=github&logoColor=white"
+    src="https://img.shields.io/badge/EXPLORE_MY_WORK-8B5CF6?style=for-the-badge&logo=github&logoColor=white"
     alt="Explore my GitHub"
   />
 </a>
 
-</td>
-</tr>
-</table>
+<br/><br/>
+
+<sub>✦ BUILDING · LEARNING · INNOVATING ✦</sub>
 
 </div>
+
 
 ---
 
