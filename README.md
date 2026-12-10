@@ -11,12 +11,14 @@
 <img
   src="./Neon%2520Coder%2520Girl_%2520A%2520Nine-Frame%2520Animation.gif"
   width="270"
+ heghit='850'>
   alt="Melat coding portrait"
 />
 
 
 </td>
-<td width="50%" valign="middle">
+<td width="50%" valign="middle"
+ heghit="850">
 
 <h1>Hi there, I am Melat</h1>
 
