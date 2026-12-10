@@ -1,14 +1,9 @@
  
-<!-- PROFILE BANNER -->
+ <div align="center">
+  <img src="./github-banner.png" width="100%" alt="Melat Mulubirhan GitHub Banner"/>
+</div>
+
 <div align="center">
-
-  <img
-    src="./github-banner.png"
-    width="100%"
-    alt="Melat Mulubirhan | Software Engineering Student"
-  />
-
-  <br/>
 
   <img src="https://img.shields.io/badge/SOFTWARE_ENGINEERING-8B5CF6?style=for-the-badge&labelColor=0D0B18" />
   <img src="https://img.shields.io/badge/OPEN_TO_LEARNING-6366F1?style=for-the-badge&labelColor=0D0B18" />
