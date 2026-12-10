@@ -1,13 +1,12 @@
  
 <!-- ================= HERO SECTION ================= -->
-
-<div align="center">
-
-<img
-  src="./Neon%20Coder%20Girl_%20A%20Nine-Frame%20Animation.gif"
-  width="100%"
-  alt="Melat - Cyber Developer"
-/>
+ <div align="center">
+  <img
+    src="./Neon%20Coder%20Girl_%20A%20Nine-Frame%20Animation.gif"
+    width="100%"
+    alt="Melat Cyber Developer"
+  />
+</div>
 
 <br/>
 
