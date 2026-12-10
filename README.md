@@ -41,7 +41,6 @@
 
 </div>
 
-
 ---
 
 ## <img src="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/person-badge.svg" width="22" alt="About"/> About Me
@@ -65,7 +64,7 @@ I'm a Software Engineering student at Adama Science and Technology University, i
 </div>
 
 ---
- 
+
 ## <img src="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/briefcase.svg" width="22" alt=""/> Featured Projects
 
 <div align="center">
@@ -145,7 +144,6 @@ A personal website showcasing my developer profile, skills, projects, and profes
 
 </div>
 
-
 ---
 
 ## <img src="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/images.svg" width="22" alt="Gallery"/> GooMel | Project Preview
@@ -154,55 +152,9 @@ A personal website showcasing my developer profile, skills, projects, and profes
 
 <b>Restaurant Digital Platform</b>
 
-</div>
-
-<table>
-<tr>
-<td width="50%" align="center" valign="top">
+<br/><br/>
 
 <b>01.  Digital Menu</b>
-
-<br/><br/>
-
-<img src="./screenshots/goomel-home.jpg" width="95%" alt="GooMel Homepage"/>
-
-</td>
-<td width="50%" align="center" valign="top">
-
-<b>02.    Homepage</b>
-
-<br/><br/>
-
-<img src="./screenshots/goomel-menu.png" width="95%" alt="GooMel Restaurant Menu"/>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" align="center" valign="top">
-
-<b>03.  Admin Dashboard</b>
-
-<br/><br/>
-
-<img src="./screenshots/goomel-order.png" width="95%" alt="GooMel Customer Ordering"/>
-
-</td>
-<td width="50%" align="center" valign="top">
-
-<b>04.  ManagerDashboard</b>
-
-<br/><br/>
- 
-## <img src="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/images.svg" width="22" alt=""/> GooMel | Project Preview
-
-<div align="center">
-
-**RESTAURANT DIGITAL PLATFORM**
-
-<br/>
-
-**01 · <img src="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/house.svg" width="16" alt=""/> Homepage**
 
 <img
   src="./screenshots/goomel-home.jpg"
@@ -212,7 +164,7 @@ A personal website showcasing my developer profile, skills, projects, and profes
 
 ---
 
-**02 · <img src="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/menu-button-wide.svg" width="16" alt=""/> Digital Menu**
+<b>02.  Manager Dashboard</b>
 
 <img
   src="./screenshots/goomel-menu.png"
@@ -222,7 +174,7 @@ A personal website showcasing my developer profile, skills, projects, and profes
 
 ---
 
-**03 · <img src="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/cart.svg" width="16" alt=""/> Customer Ordering**
+<b>03.  Admin Dashboard</b>
 
 <img
   src="./screenshots/goomel-order.png"
@@ -232,7 +184,7 @@ A personal website showcasing my developer profile, skills, projects, and profes
 
 ---
 
-**04 · <img src="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/graph-up.svg" width="16" alt=""/> Manager Dashboard**
+<b>04. Manager Dashboard</b>
 
 <img
   src="./screenshots/goomel-dashboard.jpg"
