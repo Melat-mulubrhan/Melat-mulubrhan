@@ -1,4 +1,13 @@
  <!-- ANIMATED INTRODUCTION -->
+ 
+<div align="center">
+  <img
+    src="./melat-profile.gif"
+    width="100%"
+    alt="Melat - Cyber Coder"
+  />
+</div>
+
 <div align="center">
  
  
