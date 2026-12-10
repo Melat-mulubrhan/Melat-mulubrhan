@@ -1,9 +1,15 @@
  <!-- ANIMATED INTRODUCTION -->
 <div align="center">
  
+ 
 <div align="center">
-  <img src="https://github.com/Melat-mulubrhan/Melat-mulubrhan/blob/main/melat-github-animated-profile%20(1).gif?raw=true" width="350" alt="Melat animated GitHub profile">
+  <img
+    src="https://github.com/Melat-mulubrhan/Melat-mulubrhan/blob/main/melat-github-animated-profile%20(1).gif?raw=true"
+    width="260"
+    alt="Melat's animated profile"
+  />
 </div>
+
 
 # Hi, I'm Melat Mulubrhan 👋
 
