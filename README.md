@@ -2,13 +2,21 @@
 <div align="center">
  
  
-<div align="center">
-  <img
-    src="https://github.com/Melat-mulubrhan/Melat-mulubrhan/blob/main/melat-github-animated-profile%20(1).gif?raw=true"
-    width="260"
-    alt="Melat's animated profile"
-  />
-</div>
+ 
+<table>
+<tr>
+<td width="35%" align="center">
+<img src="./melat-profile.gif" width="250" alt="Melat profile animation">
+</td>
+<td width="65%">
+<h1>Hi, I'm Melat</h1>
+<h3>Software Engineering Student | Aspiring Software Developer</h3>
+<p>Building creative ideas into practical software solutions.</p>
+<p>Interested in Web Development, Backend Engineering and Technology.</p>
+</td>
+</tr>
+</table>
+
 
 
 # Hi, I'm Melat Mulubrhan 👋
