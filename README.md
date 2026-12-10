@@ -13,7 +13,7 @@
 <tr>
 <td width="50%" align="center"
  valign="middle">
- <img
+ <img 
   src="./Neon%20Coder%20Girl_%20A%20Nine-Frame%20Animation.gif"
   width=" 300"
   height="850"
