@@ -146,9 +146,11 @@ My personal website for presenting my developer profile and professional journey
 
 ## <img src="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/images.svg" width="22" alt="Gallery"/> GooMel | Project Preview
 
-<p align="center">
+<div align="center">
+
 <b>Restaurant Digital Platform</b>
-</p>
+
+</div>
 
 <table>
 <tr>
@@ -204,9 +206,17 @@ My personal website for presenting my developer profile and professional journey
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=melat-mulubrhan&show_icons=true&theme=tokyonight&hide_border=true" width="48%" alt="GitHub Statistics"/>
+<img
+src="https://github-stats-extended.vercel.app/api?username=melat-mulubrhan&show_icons=true&theme=tokyonight&hide_border=true"
+width="48%"
+alt="GitHub Statistics"
+/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=melat-mulubrhan&layout=compact&theme=tokyonight&hide_border=true" width="48%" alt="Most Used Languages"/>
+<img
+src="https://github-stats-extended.vercel.app/api/top-langs/?username=melat-mulubrhan&layout=compact&theme=tokyonight&hide_border=true"
+width="48%"
+alt="Most Used Languages"
+/>
 
 </div>
 
