@@ -159,7 +159,7 @@ A personal website showcasing my developer profile, skills, projects, and profes
 <img
   src="./screenshots/goomel-home.jpg"
   width="100%"
-  alt="GooMel Homepage"
+ 
 />
 
 ---
@@ -169,7 +169,7 @@ A personal website showcasing my developer profile, skills, projects, and profes
 <img
   src="./screenshots/goomel-menu.png"
   width="100%"
-  alt="GooMel Digital Menu"
+ 
 />
 
 ---
@@ -179,7 +179,7 @@ A personal website showcasing my developer profile, skills, projects, and profes
 <img
   src="./screenshots/goomel-order.png"
   width="100%"
-  alt="GooMel Customer Ordering"
+   
 />
 
 ---
@@ -189,7 +189,7 @@ A personal website showcasing my developer profile, skills, projects, and profes
 <img
   src="./screenshots/goomel-dashboard.jpg"
   width="100%"
-  alt="GooMel Manager Dashboard"
+ 
 />
 
 <br/>
