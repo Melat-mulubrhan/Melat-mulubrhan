@@ -1,4 +1,5 @@
-  <div align="center">
+ 
+<div align="center">
 
 <table>
 <tr>
@@ -7,16 +8,16 @@
 </td>
 <td width="62%" valign="middle">
 
-# MELAT MULUBIRHAN
+<h1>MELAT MULUBIRHAN</h1>
 
-### Software Engineering Student
+<h3>Software Engineering Student</h3>
 
-**Aspiring Full-Stack Developer**
+<b>Aspiring Full-Stack Developer</b>
 
-Building practical digital solutions through creativity, technology, and continuous learning.
+<p>Building practical digital solutions through creativity, technology, and continuous learning.</p>
 
 <a href="https://github.com/melat-mulubrhan">
-<img src="https://img.shields.io/badge/GitHub-Visit%20Profile-8B5CF6?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-Visit%20Profile-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile"/>
 </a>
 
 </td>
@@ -27,7 +28,7 @@ Building practical digital solutions through creativity, technology, and continu
 
 ---
 
-## <img src="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/person-badge.svg" width="22"/> About Me
+## <img src="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/person-badge.svg" width="22" alt="About"/> About Me
 
 I'm a Software Engineering student at Adama Science and Technology University, interested in building useful software and exploring modern technologies.
 
@@ -37,23 +38,27 @@ I'm a Software Engineering student at Adama Science and Technology University, i
 - Exploring creative software solutions.
 - Continuously improving my programming skills.
 
-## <img src="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/code-slash.svg" width="22"/> Technologies & Tools
+---
+
+## <img src="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/code-slash.svg" width="22" alt="Code"/> Technologies & Tools
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,python,cpp,java,firebase,git,github,vscode&perline=6"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,python,cpp,java,firebase,git,github,vscode&perline=6" alt="Technologies and Tools"/>
 
 </div>
 
-## <img src="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/briefcase.svg" width="22"/> Featured Projects
+---
+
+## <img src="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/briefcase.svg" width="22" alt="Projects"/> Featured Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 01. GooMel
+<h3>01. GooMel</h3>
 
-**Restaurant Digital Platform**
+<b>Restaurant Digital Platform</b>
 
 A platform designed to help restaurants establish and manage their digital presence.
 
@@ -66,9 +71,9 @@ A platform designed to help restaurants establish and manage their digital prese
 </td>
 <td width="50%" valign="top">
 
-### 02. Pink Fashion Store
+<h3>02. Pink Fashion Store</h3>
 
-**Fashion E-commerce Website**
+<b>Fashion E-commerce Website</b>
 
 An online fashion store project focused on presenting products and creating a simple shopping experience.
 
@@ -83,9 +88,9 @@ An online fashion store project focused on presenting products and creating a si
 <tr>
 <td width="50%" valign="top">
 
-### 03. Nardi's
+<h3>03. Nardi's</h3>
 
-**Shop Website Project**
+<b>Shop Website Project</b>
 
 A digital shop project focused on presenting a business and its products online.
 
@@ -97,9 +102,9 @@ A digital shop project focused on presenting a business and its products online.
 </td>
 <td width="50%" valign="top">
 
-### 04. Summer Tutor
+<h3>04. Summer Tutor</h3>
 
-**Educational Project**
+<b>Educational Project</b>
 
 A tutoring project focused on supporting students through educational and learning opportunities.
 
@@ -114,9 +119,9 @@ A tutoring project focused on supporting students through educational and learni
 <tr>
 <td width="50%" valign="top">
 
-### 05. Personal Developer Portfolio
+<h3>05. Personal Developer Portfolio</h3>
 
-**Personal Portfolio Website**
+<b>Personal Portfolio Website</b>
 
 My personal website for presenting my developer profile and professional journey.
 
@@ -127,20 +132,50 @@ My personal website for presenting my developer profile and professional journey
 - Professional online presence
 
 </td>
-<td width="50%" valign="top" align="center">
+<td width="50%" valign="middle" align="center">
 
-### MORE TO COME
+<h3>MORE TO COME</h3>
 
-Continuously learning, experimenting, and building new digital solutions.
+<p>Continuously learning, experimenting, and building new digital solutions.</p>
 
 </td>
 </tr>
 </table>
 
-## <img src="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/graph-up.svg" width="22"/> GitHub Statistics
+---
+
+## <img src="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/graph-up.svg" width="22" alt="Statistics"/> GitHub Statistics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=melat-mulubrhan&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics"/>
+<img src="https://github-readme-stats.vercel.app/api?username=melat-mulubrhan&show_icons=true&theme=tokyonight&hide_border=true" width="48%" alt="GitHub Statistics"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=melat-mul
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=melat-mulubrhan&layout=compact&theme=tokyonight&hide_border=true" width="48%" alt="Most Used Languages"/>
+
+</div>
+
+---
+
+## <img src="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/link-45deg.svg" width="22" alt="Connect"/> Connect
+
+<div align="center">
+
+<a href="https://github.com/melat-mulubrhan">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+<h3>BUILD. LEARN. CREATE.</h3>
+
+<i>Turning ideas into reality, one line of code at a time.</i>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=8B5CF6&height=90&section=footer" width="100%" alt="Purple wave footer"/>
+
+</div>
