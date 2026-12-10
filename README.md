@@ -1,25 +1,18 @@
  
-
-  
-
- 
-
 ---
-
 
 <div align="center">
 
 <table>
 <tr>
-<td width="50%" align="center"
- valign="middle">
- <img 
+<td width="50%" align="center" valign="middle">
+
+<img
   src="./Neon%20Coder%20Girl_%20A%20Nine-Frame%20Animation.gif"
-  width=" 300"
-  height="850"
+  width="270"
   alt="Melat coding portrait"
-  style="border-radius: 25px; border: 2px solid #8B5CF6;"
 />
+
 </td>
 <td width="50%" valign="middle">
 
