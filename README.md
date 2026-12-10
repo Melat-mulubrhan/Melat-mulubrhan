@@ -15,7 +15,7 @@
  valign="middle">
  <img
   src="./Neon%20Coder%20Girl_%20A%20Nine-Frame%20Animation.gif"
-  width="240"
+  width=" 300"
   height="850"
   alt="Melat coding portrait"
   style="border-radius: 25px; border: 2px solid #8B5CF6;"
