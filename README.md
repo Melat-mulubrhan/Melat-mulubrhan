@@ -169,7 +169,7 @@ A personal website showcasing my developer profile, skills, projects, and profes
 </td>
 <td width="50%" align="center" valign="top">
 
-<b>02.  Homepage</b>
+<b>02.   Manager Dashboard</b>
 
 <br/><br/>
 
@@ -190,7 +190,7 @@ A personal website showcasing my developer profile, skills, projects, and profes
 </td>
 <td width="50%" align="center" valign="top">
 
-<b>04. Manager Dashboard</b>
+<b>04.  Homepage</b>
 
 <br/><br/>
 
