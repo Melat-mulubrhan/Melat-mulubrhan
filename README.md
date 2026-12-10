@@ -11,34 +11,36 @@
 <td width="50%" align="center" valign="middle">
 
 <h1>
-  <span style="color:#A78BFA;">Hi there,</span>
+  <span style="color:#A78BFA;">HELLO, WORLD.</span>
   <br/>
-  <span style="color:#60A5FA;">I'm Melat</span>
+  <span style="color:#60A5FA;">I'M MELAT.</span>
 </h1>
 
-<h2>
-  <span style="color:#C084FC;">Software Engineering Student</span>
-</h2>
-
 <h3>
-  <span style="color:#818CF8;">Aspiring Full-Stack Developer</span>
+  <span style="color:#C084FC;">SOFTWARE ENGINEERING STUDENT</span>
 </h3>
 
 <p>
-  <span style="color:#CBD5E1; font-size:16px;">
-    Building practical digital solutions through creativity,
-    technology, and continuous learning.
-  </span>
+  <b>
+    <span style="color:#818CF8;">ASPIRING FULL-STACK DEVELOPER</span>
+  </b>
+</p>
+
+<p>
+  Creating thoughtful digital experiences through code,
+  <br/>
+  creativity, and continuous learning.
 </p>
 
 <br/>
 
 <a href="https://github.com/melat-mulubrhan">
-  <img
-    src="https://img.shields.io/badge/EXPLORE%20MY%20GITHUB-8B5CF6?style=for-the-badge&logo=github&logoColor=white"
-    alt="Explore my GitHub"
-  />
+  <img src="https://img.shields.io/badge/EXPLORE_MY_WORK-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="Explore my GitHub"/>
 </a>
+
+<br/><br/>
+
+<sub>✦ BUILDING · LEARNING · INNOVATING ✦</sub>
 
 </td>
 </tr>
@@ -168,7 +170,7 @@ My personal website for presenting my developer profile and professional journey
 
 <div align="center">
 
-<b>Restaurant Digital Platform</b>
+<b>RESTAURANT DIGITAL PLATFORM</b>
 
 </div>
 
