@@ -1,12 +1,40 @@
- <div align="center">
-  <img src="./github-banner.png" width="100%" alt="Melat Mulubirhan GitHub Banner"/>
+ 
+<!-- PROFILE BANNER -->
+<div align="center">
+
+  <img
+    src="./github-banner.png"
+    width="100%"
+    alt="Melat Mulubirhan | Software Engineering Student"
+  />
+
+  <br/>
+
+  <img src="https://img.shields.io/badge/SOFTWARE_ENGINEERING-8B5CF6?style=for-the-badge&labelColor=0D0B18" />
+  <img src="https://img.shields.io/badge/OPEN_TO_LEARNING-6366F1?style=for-the-badge&labelColor=0D0B18" />
+
+  <br/><br/>
+
+  <a href="https://github.com/melat-mulubrhan">
+    <img src="https://img.shields.io/badge/EXPLORE_MY_PROJECTS-Visit%20GitHub-8B5CF6?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+
 </div>
+
+---
+
+
 <div align="center">
 
 <table>
 <tr>
 <td width="38%" align="center">
-<img src="./Neon%20Coder%20Girl_%20A%20Nine-Frame%20Animation.gif" width="270" alt="Melat coding portrait"/>
+ <img
+  src="./Neon%20Coder%20Girl_%20A%20Nine-Frame%20Animation.gif"
+  width="270"
+  alt="Melat coding portrait"
+  style="border-radius: 25px; border: 2px solid #8B5CF6;"
+/>
 </td>
 <td width="62%" valign="middle">
 
