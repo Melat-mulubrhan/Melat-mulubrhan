@@ -1,18 +1,14 @@
  
 <div align="center">
 
-<table width="100%" cellspacing="0" cellpadding="0" border="0">
+<table width="100%" border="0" cellpadding="0" cellspacing="0">
 <tr>
-<td width="50%" align="center" valign="middle" style="padding:0; margin:0;">
+<td width="50%" align="left" valign="middle">
 
-<img
-  src="./coding.gif"
-  width="100%"
-  alt="Melat coding portrait"
-/>
+<img src="./coding.gif" width="100%" alt="Melat coding animation"/>
 
 </td>
-<td width="50%" align="center" valign="middle" style="padding:0; margin:0;">
+<td width="50%" align="center" valign="middle">
 
 <h1>Hi there, I am Melat</h1>
 
