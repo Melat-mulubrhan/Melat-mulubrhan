@@ -154,7 +154,7 @@ A personal website showcasing my developer profile, skills, projects, and profes
 
 <br/><br/>
 
-<b>01.  Digital Menu</b>
+ 
 
 <img
   src="./screenshots/goomel-home.jpg"
@@ -164,7 +164,7 @@ A personal website showcasing my developer profile, skills, projects, and profes
 
 ---
 
-<b>02.  Manager Dashboard</b>
+ 
 
 <img
   src="./screenshots/goomel-menu.png"
@@ -174,7 +174,7 @@ A personal website showcasing my developer profile, skills, projects, and profes
 
 ---
 
-<b>03.  Admin Dashboard</b>
+ 
 
 <img
   src="./screenshots/goomel-order.png"
@@ -184,7 +184,7 @@ A personal website showcasing my developer profile, skills, projects, and profes
 
 ---
 
-<b>04. Manager Dashboard</b>
+ 
 
 <img
   src="./screenshots/goomel-dashboard.jpg"
