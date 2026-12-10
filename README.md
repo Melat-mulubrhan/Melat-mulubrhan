@@ -15,9 +15,7 @@
 
   <br/><br/>
 
-  <a href="https://github.com/melat-mulubrhan">
-    <img src="https://img.shields.io/badge/EXPLORE_MY_PROJECTS-Visit%20GitHub-8B5CF6?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
+  
 
 </div>
 
