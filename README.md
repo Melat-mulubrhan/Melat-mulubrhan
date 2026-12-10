@@ -8,23 +8,41 @@
 <img src="./animation.gif.gif" width="100%" alt="Melat coding animation"/>
 
 </td>
-<td width="50%" align="center" valign="middle">
+ 
+<div align="center">
 
-<h1>Hi there, I am Melat</h1>
+<h1>
+  <span style="color:#A78BFA;">Hi there,</span>
+  <br/>
+  <span style="color:#60A5FA;">I'm Melat</span>
+</h1>
 
-<h3>Software Engineering Student</h3>
+<h2>
+  <span style="color:#C084FC;">Software Engineering Student</span>
+</h2>
 
-<b>Aspiring Full-Stack Developer</b>
+<h3>
+  <span style="color:#818CF8;">Aspiring Full-Stack Developer</span>
+</h3>
 
-<p>Building practical digital solutions through creativity, technology, and continuous learning.</p>
+<p>
+  <span style="color:#CBD5E1; font-size:16px;">
+    Building practical digital solutions through creativity,
+    technology, and continuous learning.
+  </span>
+</p>
+
+<br/>
 
 <a href="https://github.com/melat-mulubrhan">
-<img src="https://img.shields.io/badge/GitHub-Visit%20Profile-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile"/>
+  <img
+    src="https://img.shields.io/badge/EXPLORE%20MY%20GITHUB-8B5CF6?style=for-the-badge&logo=github&logoColor=white"
+    alt="Explore my GitHub"
+  />
 </a>
 
-</td>
-</tr>
-</table>
+</div>
+
 
 </div>
 
